@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-30
+
 ### Fixed
 
 - Pass the IntelliJ Plugin Verifier on the latest IntelliJ IDEA (2026.3): the structure view no longer calls the override-only `Navigatable.navigate`, and the message bundle no longer uses the deprecated `DynamicBundle` constructor.
@@ -54,5 +56,6 @@
 - Pre-release channel publishing allocates a build number automatically (`0.2.0-eap.1`, `-eap.2`, ...), so the same version is never uploaded twice.
   <br/>事前公開チャンネルへの公開でビルド番号を自動採番する（`0.2.0-eap.1`, `-eap.2` ...）。同じ版を二度上げてしまうことがなくなる。
 
-[Unreleased]: https://github.com/gekal-study-tools/intellij-platform-plugin-flowable-editor/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/gekal-study-tools/intellij-platform-plugin-flowable-editor/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/gekal-study-tools/intellij-platform-plugin-flowable-editor/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/gekal-study-tools/intellij-platform-plugin-flowable-editor/commits/v0.1.0

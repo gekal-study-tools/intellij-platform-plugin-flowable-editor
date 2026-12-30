@@ -10,6 +10,7 @@ import com.intellij.pom.Navigatable
 import com.intellij.psi.PsiElement
 import com.intellij.psi.xml.XmlFile
 import com.intellij.psi.xml.XmlTag
+import com.intellij.util.PsiNavigateUtil
 import javax.swing.Icon
 
 /**
@@ -34,8 +35,10 @@ abstract class BpmnTreeElement<T : PsiElement>(private val psiElement: T) :
 
     protected abstract fun childElements(): List<TreeElement>
 
+    // Navigatable.navigate は @ApiStatus.OverrideOnly で、プラグインから直接呼ぶと
+    // Plugin Verifier に違反として扱われる。公開ユーティリティ経由で移動する。
     override fun navigate(requestFocus: Boolean) {
-        (element as? Navigatable)?.navigate(requestFocus)
+        PsiNavigateUtil.navigate(element, requestFocus)
     }
 
     override fun canNavigate(): Boolean = (element as? Navigatable)?.canNavigate() ?: false

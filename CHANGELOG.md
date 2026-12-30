@@ -4,6 +4,11 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Pass the IntelliJ Plugin Verifier on the latest IntelliJ IDEA (2026.3): the structure view no longer calls the override-only `Navigatable.navigate`, and the message bundle no longer uses the deprecated `DynamicBundle` constructor.
+  <br/>最新の IntelliJ IDEA (2026.3) で Plugin Verifier の検査を通るようにした。構造ビューから override-only の `Navigatable.navigate` を直接呼ばないようにし、メッセージバンドルで非推奨の `DynamicBundle` コンストラクタを使わないようにした。
+
 ## [0.1.0] - 2026-08-25
 
 ### Added

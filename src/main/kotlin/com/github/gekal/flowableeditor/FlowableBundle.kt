@@ -7,7 +7,8 @@ import org.jetbrains.annotations.PropertyKey
 @NonNls
 private const val BUNDLE = "messages.FlowableBundle"
 
-object FlowableBundle : DynamicBundle(BUNDLE) {
+// 文字列だけを受け取るコンストラクタは非推奨。読み込み元のクラスを明示する。
+object FlowableBundle : DynamicBundle(FlowableBundle::class.java, BUNDLE) {
 
     operator fun get(@PropertyKey(resourceBundle = BUNDLE) key: String, vararg params: Any) =
         getMessage(key, *params)
